@@ -7,7 +7,9 @@ import { readFileSync } from 'fs';
 
 @Module({
   imports: [
-    TypeOrmModule.forRoot(JSON.parse(readFileSync('ormconfig.json',  'utf8'))),
+    TypeOrmModule.forRoot(
+      JSON.parse(readFileSync('ormconfig.json', 'utf8')),
+    ),
     BookModule],
   controllers: [AppController],
   providers: [AppService],
